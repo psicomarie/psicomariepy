@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Psic. Mariela Florentín | PsicoMarie</title>
+    <!-- Tailwind CSS para diseño fluido y premium -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Iconos profesionales FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts elegantes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['Cinzel', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            gold: '#D4AF37',
+                            goldDark: '#AA820A',
+                            sand: '#FAF8F5',
+                            cream: '#F4F0EA',
+                            charcoal: '#1A1C1E',
+                            slate: '#2D3135',
+                            accent: '#8C6239'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .smooth-transition {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .hover-gold-glow:hover {
+            box-shadow: 0 10px 30px -10px rgba(212, 175, 55, 0.3);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #1A1C1E 30%, #AA820A 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-brand-sand font-sans text-brand-charcoal antialiased">
+
+    <!-- BANNER DE ENFOQUE INTERNACIONAL -->
+    <div class="bg-brand-charcoal text-brand-cream text-center py-2.5 px-4 text-xs tracking-widest uppercase font-semibold">
+        <i class="fa-solid fa-globe text-brand-gold mr-2 animate-pulse"></i> Atención Online Internacional adaptada a tu huso horario
+    </div>
+
+    <!-- CABECERA PRINCIPAL (NAV & LOGO) -->
+    <header class="bg-white/80 backdrop-blur-md sticky top-0 z-40 border-b border-stone-200 py-4 px-6 smooth-transition">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <!-- LOGOTIPO INTEGRADO DESDE ARCHIVO "Main Logo (1).png" -->
+            <div class="flex items-center justify-center sm:justify-start">
+                <img src="Main Logo (1).png" alt="PsicoMarie | Bitácora de una mente viajera" class="h-16 md:h-20 w-auto object-contain hover:scale-105 transition-transform duration-300">
+            </div>
+            <!-- ENLACES RÁPIDOS Y REDES -->
+            <div class="flex flex-col sm:flex-row items-center gap-4 sm:gap-6 text-xs uppercase tracking-wider font-bold text-stone-600">
+                <div class="flex gap-4">
+                    <a href="#sobre-mi" class="hover:text-brand-goldDark transition-colors">Sobre Mí</a>
+                    <a href="#beneficios" class="hover:text-brand-goldDark transition-colors">Beneficios</a>
+                    <a href="#servicios" class="hover:text-brand-goldDark transition-colors">Carta de Servicios</a>
+                    <a href="#metodos-pago" class="hover:text-brand-goldDark transition-colors">Pagos</a>
+                </div>
+                <!-- Redes Sociales de Cabecera -->
+                <div class="flex items-center gap-3.5 border-t sm:border-t-0 sm:border-l border-stone-200 pt-2.5 sm:pt-0 sm:pl-4">
+                    <a href="https://www.instagram.com/psico.mariefm?utm_source=qr&igsh=MXFmcWZoYjRzaXkzMA==" target="_blank" class="text-stone-500 hover:text-brand-goldDark transition-colors text-sm" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@psico.marie?_r=1&_t=ZS-96sRi721UFs" target="_blank" class="text-stone-500 hover:text-brand-goldDark transition-colors text-sm" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://www.facebook.com/share/18isy36cmR/" target="_blank" class="text-stone-500 hover:text-brand-goldDark transition-colors text-sm" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.linkedin.com/in/psico-mariela-florentin-3b4ba2318?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="text-stone-500 hover:text-brand-goldDark transition-colors text-sm" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative overflow-hidden py-16 lg:py-20 border-b border-stone-200 bg-white">
+        <!-- Representación sutil de encaje Ñandutí paraguayo de fondo en SVG -->
+        <div class="absolute right-0 top-0 -mr-20 -mt-20 w-[450px] h-[450px] opacity-[0.03] pointer-events-none select-none">
+            <svg viewBox="0 0 100 100" class="w-full h-full text-brand-gold">
+                <circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" stroke-width="0.5"/>
+                <circle cx="50" cy="50" r="35" fill="none" stroke="currentColor" stroke-width="0.3"/>
+                <circle cx="50" cy="50" r="25" fill="none" stroke="currentColor" stroke-width="0.3"/>
+                <path d="M 50 5 L 50 95 M 5 50 L 95 50 M 18.2 18.2 L 81.8 81.8 M 18.2 81.8 L 81.8 18.2 M 30 10 L 70 90 M 10 30 L 90 70" stroke="currentColor" stroke-width="0.2"/>
+            </svg>
+        </div>
+
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <!-- TEXTO DE COPYWRITING -->
+            <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                <span class="inline-flex items-center gap-2 bg-brand-gold/10 text-brand-goldDark px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest">
+                    <span class="w-2 h-2 rounded-full bg-brand-goldDark animate-ping"></span> Transformación Estratégica con Propósito
+                </span>
+                
+                <h1 class="text-3xl sm:text-4xl lg:text-5.5xl font-bold leading-tight font-serif text-brand-slate text-gradient">
+                    Del bloqueo emocional y financiero a <span class="text-brand-goldDark">soluciones efectivas</span> en tiempo breve.
+                </h1>
+                
+                <p class="text-base sm:text-lg text-stone-600 leading-relaxed max-w-xl mx-auto lg:mx-0">
+                    Transformamos tus resultados sin perder el tiempo, uniendo Terapia Breve Estratégica, Mentoría Financiera e Hipnoterapia Clínica diseñada a tu medida.
+                </p>
+
+                <!-- MÁXIMA CONFIANZA -->
+                <div class="grid grid-cols-3 gap-4 pt-2 max-w-md mx-auto lg:mx-0 text-left">
+                    <div class="border-l-2 border-brand-gold pl-3">
+                        <span class="block text-[10px] font-bold text-brand-slate uppercase tracking-wider">Modelo Clínico</span>
+                        <span class="text-[11px] font-extrabold text-brand-goldDark">Terapia Breve</span>
+                    </div>
+                    <div class="border-l-2 border-brand-gold pl-3">
+                        <span class="block text-[10px] font-bold text-brand-slate uppercase tracking-wider">Desarrollo</span>
+                        <span class="text-[11px] font-extrabold text-brand-goldDark">Estructura Financiera</span>
+                    </div>
+                    <div class="border-l-2 border-brand-gold pl-3">
+                        <span class="block text-[10px] font-bold text-brand-slate uppercase tracking-wider">Mente</span>
+                        <span class="text-[11px] font-extrabold text-brand-goldDark">Hipnosis Clínica</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4">
+                    <a href="#sobre-mi" class="bg-brand-charcoal hover:bg-brand-goldDark text-white px-8 py-4 rounded-xl font-bold transition-all duration-300 text-center shadow-lg transform hover:-translate-y-0.5">
+                        Conocer a Mariela <i class="fa-solid fa-arrow-right ml-2 text-brand-gold"></i>
+                    </a>
+                    <a href="#servicios" class="border border-brand-charcoal/30 hover:border-brand-charcoal text-brand-charcoal px-8 py-4 rounded-xl font-medium transition-all duration-300 text-center">
+                        Ver Opciones de Inversión
+                    </a>
+                </div>
+            </div>
+
+            <!-- FOTO DE PRESENTACIÓN REAL UTILIZANDO IMG_2575.jpg -->
+            <div class="lg:col-span-5 flex justify-center">
+                <div class="relative bg-white p-5 rounded-3xl shadow-xl border border-stone-100 max-w-sm w-full">
+                    <div class="absolute -top-3 -right-3 bg-brand-gold text-brand-charcoal font-bold text-[10px] tracking-wider uppercase px-4 py-1.5 rounded-full shadow-md z-10">
+                        Sinergia Mente &amp; Finanzas
+                    </div>
+                    
+                    <div class="absolute -top-3 -left-3 bg-white border border-stone-200/50 rounded-xl px-2.5 py-1.5 flex items-center gap-1.5 shadow-md z-10">
+                        <span class="text-[14px]">🇵🇾</span>
+                        <span class="text-[9px] font-extrabold uppercase tracking-widest text-stone-500 font-sans">Lambaré</span>
+                    </div>
+
+                    <div class="w-full h-[450px] rounded-2xl overflow-hidden bg-brand-cream relative shadow-inner">
+                        <!-- Foto real de Mariela Florentín sin fallback externo -->
+                        <img src="IMG_2575.jpg" alt="Psic. Mariela Florentín" class="w-full h-full object-cover object-center">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-charcoal/40 via-transparent to-transparent"></div>
+                    </div>
+                    
+                    <div class="mt-4 flex items-center justify-center text-xs text-stone-500 bg-brand-sand p-3 rounded-xl border border-stone-100 font-medium">
+                        <span class="flex items-center gap-1.5">
+                            <i class="fa-solid fa-certificate text-brand-goldDark"></i>
+                            Atención personalizada y confidencial
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN SOBRE MÍ -->
+    <section id="sobre-mi" class="py-16 bg-brand-cream/30 border-b border-stone-200 relative overflow-hidden">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Columna Izquierda: Mensaje y credenciales -->
+                <div class="lg:col-span-5 space-y-4">
+                    <span class="text-xs font-bold tracking-widest uppercase text-brand-goldDark">El Alma del Proyecto</span>
+                    <h2 class="text-3xl font-serif font-bold text-brand-slate">Psic. Mariela Florentín</h2>
+                    <p class="text-stone-500 text-xs sm:text-sm font-semibold tracking-wider uppercase">
+                        Psicóloga • Hipnoterapeuta • Máster en TBE • Mentora Financiera
+                    </p>
+                    <div class="h-1 w-20 bg-brand-gold rounded"></div>
+                    
+                    <!-- Credenciales Rápidas en Insignias -->
+                    <div class="grid grid-cols-2 gap-3 pt-4">
+                        <div class="bg-white p-3 rounded-xl border border-stone-100 flex items-center gap-2.5">
+                            <i class="fa-solid fa-graduation-cap text-brand-goldDark text-base"></i>
+                            <span class="text-[11px] font-bold text-stone-700 leading-tight">Máster en Terapia Breve</span>
+                        </div>
+                        <div class="bg-white p-3 rounded-xl border border-stone-100 flex items-center gap-2.5">
+                            <i class="fa-solid fa-wallet text-brand-goldDark text-base"></i>
+                            <span class="text-[11px] font-bold text-stone-700 leading-tight">Finanzas Conductuales</span>
+                        </div>
+                        <div class="bg-white p-3 rounded-xl border border-stone-100 flex items-center gap-2.5">
+                            <i class="fa-solid fa-brain text-brand-goldDark text-base"></i>
+                            <span class="text-[11px] font-bold text-stone-700 leading-tight">Hipnoterapeuta Clínica</span>
+                        </div>
+                        <div class="bg-white p-3 rounded-xl border border-stone-100 flex items-center gap-2.5">
+                            <i class="fa-solid fa-pen-fancy text-brand-goldDark text-base"></i>
+                            <span class="text-[11px] font-bold text-stone-700 leading-tight">Futura Escritora</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Narrativa de Conversión Directa -->
+                <div class="lg:col-span-7 space-y-6">
+                    <p class="text-lg font-medium text-brand-slate leading-relaxed font-serif italic">
+                        "Mi objetivo contigo es acompañarte en un proceso práctico y directo para solucionar esos problemas que te estancan o para alcanzar las metas que tenés pendientes."
+                    </p>
+                    
+                    <div class="space-y-4 text-xs sm:text-sm text-stone-600 leading-relaxed">
+                        <p>
+                            Creo firmemente que la terapia y la mentoría **no tienen por qué ser eternas**. El proceso de cambio a veces genera incomodidad y puede doler; por ello, no te prometo un camino mágico y libre de dificultades, pero sí te aseguro mi asesoramiento, mi acompañamiento cercano y el diseño de estrategias estratégicas adaptadas totalmente a vos. Como psicóloga, hipnoterapeuta, máster en Terapia Breve Estratégica, mentora financiera y viajera apasionada, combino la ciencia de la mente con herramientas prácticas del mundo financiero.
+                        </p>
+                        <p>
+                            Entiendo el mundo como un mapa de infinitas posibilidades y quiero ayudarte a trazar tu propio mapa. **Dejemos atrás el análisis eterno del pasado** y enfoquémonos en cómo destrabar tu presente hoy mismo para edificar la vida y las finanzas que mereces.
+                        </p>
+                    </div>
+
+                    <div class="pt-2">
+                        <a href="#servicios" class="inline-flex items-center gap-2 text-xs font-bold text-brand-goldDark hover:text-brand-charcoal smooth-transition">
+                            VER SERVICIOS DISPONIBLES <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FRASE SÉNECA -->
+    <section class="bg-brand-charcoal text-brand-cream py-10 relative overflow-hidden">
+        <div class="max-w-4xl mx-auto px-6 text-center space-y-3 relative z-10">
+            <i class="fa-solid fa-quote-left text-brand-gold/25 text-3xl"></i>
+            <p class="text-lg sm:text-xl font-serif italic text-stone-200 leading-relaxed tracking-wide">
+                "No hay viento favorable para el que no sabe a qué puerto se dirige."
+            </p>
+            <p class="text-xs uppercase tracking-widest font-bold text-brand-gold">— Séneca</p>
+        </div>
+    </section>
+
+    <!-- BENEFICIOS Y QUÉ SE TRABAJA -->
+    <section id="beneficios" class="py-16 bg-white border-b border-stone-200">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold tracking-widest uppercase text-brand-goldDark">Tu Cambio Empieza Aquí</span>
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-brand-slate mt-2">¿Cómo te beneficia este proceso?</h2>
+                <p class="text-stone-500 text-sm mt-2">Alineación estratégica para destrabar tu potencial integral.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-stretch">
+                <!-- Beneficios -->
+                <div class="bg-brand-sand p-8 rounded-3xl border border-stone-100 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold font-serif text-brand-slate mb-6 flex items-center gap-2">
+                            <i class="fa-solid fa-circle-arrow-up text-brand-goldDark"></i> Lo que vas a lograr conmigo:
+                        </h3>
+                        <p class="text-stone-600 text-xs sm:text-sm leading-relaxed mb-6 font-medium">
+                            Trabajamos de forma focalizada para recuperar tu paz mental y organizar tus herramientas conductuales/financieras:
+                        </p>
+                        
+                        <ul class="space-y-4 text-xs sm:text-sm">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-check text-emerald-600 mt-1 flex-shrink-0"></i>
+                                <span><strong>Soluciones rápidas a problemas complejos:</strong> Sin pérdida de tiempo; identificamos las soluciones intentadas que no están funcionando para aplicar cambios estratégicos sobre el presente.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-check text-emerald-600 mt-1 flex-shrink-0"></i>
+                                <span><strong>Alineación emocional y financiera:</strong> Rompe círculos viciosos y autosabotajes frente al dinero, organizando tus decisiones económicas de forma estratégica.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-check text-emerald-600 mt-1 flex-shrink-0"></i>
+                                <span><strong>Identidad y Autoestima Sólida:</strong> Reconstruye un diálogo interno inquebrantable, consolidando tu seguridad en entornos laborales o afectivos.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Modos de relación -->
+                <div class="bg-brand-cream/35 p-8 rounded-3xl border border-stone-100">
+                    <h3 class="text-xl font-bold font-serif text-brand-slate mb-6 flex items-center gap-2">
+                        <i class="fa-solid fa-gears text-brand-accent"></i> Tres Dimensiones de Intervención:
+                    </h3>
+                    <p class="text-stone-600 text-xs sm:text-sm leading-relaxed mb-6 font-medium">
+                        La Terapia Breve Estratégica trabaja directamente sobre la resolución de conflictos en tres áreas clave de interacción:
+                    </p>
+                    
+                    <div class="space-y-5">
+                        <div class="border-l-4 border-brand-accent pl-4">
+                            <h4 class="font-bold text-xs sm:text-sm text-brand-slate">1. Relación contigo mismo</h4>
+                            <p class="text-[11px] sm:text-xs text-stone-500 mt-1">Ansiedad, miedos limitantes, necesidad obsesiva de control, devaluación de la imagen y perfeccionismo nocivo.</p>
+                        </div>
+                        <div class="border-l-4 border-brand-accent pl-4">
+                            <h4 class="font-bold text-xs sm:text-sm text-brand-slate">2. Relación con los demás</h4>
+                            <p class="text-[11px] sm:text-xs text-stone-500 mt-1">Conflictos de pareja o de índole familiar, dificultad para establecer límites sanos o problemas de interacción social.</p>
+                        </div>
+                        <div class="border-l-4 border-brand-accent pl-4">
+                            <h4 class="font-bold text-xs sm:text-sm text-brand-slate">3. Relación con el mundo</h4>
+                            <p class="text-[11px] sm:text-xs text-stone-500 mt-1">Bloqueos de desempeño laboral, evitación constante de las dificultades e inestabilidad económica/emocional.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN INTERACTIVA DE DIVISAS -->
+    <section class="bg-white py-6 border-b border-stone-200">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="text-center sm:text-left">
+                <p class="text-xs text-stone-500 font-bold uppercase tracking-wider">
+                    <i class="fa-solid fa-coins text-brand-goldDark mr-1"></i> Selecciona tu moneda de preferencia:
+                </p>
+            </div>
+            
+            <div class="inline-flex bg-brand-sand p-1.5 rounded-2xl border border-stone-200 shadow-inner">
+                <button id="currency-pyg" onclick="setCurrency('PYG')" class="px-5 py-2 rounded-xl text-xs font-bold smooth-transition bg-brand-charcoal text-white shadow-sm">
+                     PYG (₲) • Residentes
+                </button>
+                <button id="currency-usd" onclick="setCurrency('USD')" class="px-5 py-2 rounded-xl text-xs font-bold smooth-transition text-stone-600 hover:bg-stone-200">
+                     USD ($) • Extranjero
+                </button>
+                <button id="currency-eur" onclick="setCurrency('EUR')" class="px-5 py-2 rounded-xl text-xs font-bold smooth-transition text-stone-600 hover:bg-stone-200">
+                     EUR (€) • Extranjero
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATÁLOGO DE SERVICIOS -->
+    <section id="servicios" class="py-16 max-w-6xl mx-auto px-6">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="text-xs font-bold tracking-widest uppercase text-brand-goldDark">Opciones de Inversión</span>
+            <h2 class="text-3xl font-serif font-bold text-brand-slate mt-2">Carta de Servicios Interactiva</h2>
+            <p class="text-stone-500 text-sm mt-2">Selecciona el servicio adaptado a tu momento de crecimiento.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+            
+            <!-- TARJETA 1: CONSULTA INDIVIDUAL -->
+            <div class="bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-xl smooth-transition flex flex-col h-full">
+                <div class="bg-brand-charcoal text-white text-center py-1 text-[10px] font-bold tracking-widest uppercase">
+                    Punto de partida sugerido
+                </div>
+                <div class="p-8 flex-grow">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="text-brand-goldDark text-[10px] font-bold uppercase tracking-widest">Consulta Clínica</span>
+                            <h3 class="text-xl font-bold text-brand-slate font-serif mt-1">Sesión de Terapia Breve</h3>
+                        </div>
+                        <span class="bg-emerald-50 text-emerald-700 text-xs font-bold px-3 py-1 rounded-full flex-shrink-0">1ª Evaluativa Gratis</span>
+                    </div>
+                    
+                    <p class="text-stone-500 text-xs mt-3 mb-6">
+                        Ideal para conocer la metodología estratégica, diagnosticar el circuito de soluciones intentadas que alimentan el problema y trazar el mapa de acción.
+                    </p>
+
+                    <div class="space-y-4 border-t border-b border-stone-100 py-6 my-6 text-xs sm:text-sm">
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-gift text-emerald-600 mt-1 mr-3 flex-shrink-0"></i>
+                            <div>
+                                <strong class="text-brand-slate">1ª Sesión de Evaluación Gratis (0 Gs / USD)</strong>
+                                <p class="text-[11px] text-stone-500 mt-0.5">Espacio focalizado de 30 minutos para comprender tu caso.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-circle-check text-brand-goldDark mt-1 mr-3 flex-shrink-0"></i>
+                            <div>
+                                <strong class="text-brand-slate">Valor de siguientes consultas:</strong>
+                                <p class="text-[11px] text-stone-500 mt-0.5" id="desc-individual-price">Subsecuentes a un costo cerrado y transparente.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start text-stone-500">
+                            <i class="fa-solid fa-circle-info mt-1 mr-3 flex-shrink-0 text-amber-500"></i>
+                            <div>
+                                <strong class="text-brand-slate text-xs text-stone-700 font-semibold" id="individual-com-notice">Para el extranjero: + comisión de Western Union.</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-8 bg-brand-cream/40 border-t border-stone-100 mt-auto">
+                    <span class="text-[10px] text-stone-400 block uppercase tracking-wider font-semibold">Costo a partir de la 2ª sesión</span>
+                    <div class="flex items-baseline gap-2 mt-1 mb-5">
+                        <span class="text-3xl font-bold font-serif text-brand-slate" id="price-individual" data-pyg="250000" data-usd="45" data-eur="42">₲250,000</span>
+                        <span class="text-xs text-stone-500 font-bold active-currency">PYG</span>
+                        <span class="text-[10px] text-stone-400 font-normal">(1ª Gratis)</span>
+                    </div>
+                    
+                    <button onclick="simulatePurchase('Sesión Individual (Evaluación Gratis)', '1ª Consulta de evaluación sin coste. Sesiones posteriores: ' + document.getElementById('price-individual').innerText)" class="w-full bg-brand-charcoal hover:bg-brand-goldDark text-white py-3.5 rounded-xl font-bold text-xs uppercase tracking-wider smooth-transition shadow-md">
+                        Reservar 1ª Sesión Gratis
+                    </button>
+                </div>
+            </div>
+
+            <!-- TARJETA 2: COMBO MENTALIDAD & FINANZAS -->
+            <div class="bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-xl smooth-transition flex flex-col h-full">
+                <div class="bg-brand-goldDark/10 text-brand-goldDark text-center py-1 text-[10px] font-bold tracking-widest uppercase">
+                    Acompañamiento Avanzado
+                </div>
+                <div class="p-8 flex-grow">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="text-brand-goldDark text-[10px] font-bold uppercase tracking-widest">Combo Integral #1</span>
+                            <h3 class="text-xl font-bold text-brand-slate font-serif mt-1">Mentalidad &amp; Finanzas</h3>
+                        </div>
+                        <span class="bg-brand-gold/10 text-brand-goldDark text-xs font-bold px-3 py-1 rounded-full">6 Sesiones</span>
+                    </div>
+                    
+                    <p class="text-stone-500 text-xs mt-3 mb-6">
+                        Una solución que fusiona la ciencia de la mente con la organización estratégica de deudas, creencias de merecimiento y proyección de ahorro.
+                    </p>
+
+                    <div class="space-y-4 border-t border-b border-stone-100 py-6 my-6 text-xs sm:text-sm">
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-circle-check text-brand-goldDark mt-1 mr-3 flex-shrink-0"></i>
+                            <div>
+                                <strong class="text-brand-slate">3 Sesiones Psicológicas Estratégicas</strong>
+                                <p class="text-[11px] text-stone-500 mt-0.5">Destrabar las soluciones intentadas que en lugar de resolver el conflicto lo alimentan de forma repetitiva.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-coins text-brand-goldDark mt-1 mr-3 flex-shrink-0"></i>
+                            <div>
+                                <strong class="text-brand-slate">2 Sesiones de Mentoría Financiera</strong>
+                                <p class="text-[11px] text-stone-500 mt-0.5">Emociones asociadas al dinero, decodificación de deudas y proyección de metas de ahorro o inversión.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-brain text-brand-goldDark mt-1 mr-3 flex-shrink-0"></i>
+                            <div>
+                                <strong class="text-brand-slate">1 Sesión de Hipnoterapia Clínica</strong>
+                                <p class="text-[11px] text-stone-500 mt-0.5">Alineación profunda a nivel inconsciente para afianzar tus nuevas conductas.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-8 bg-brand-cream/40 border-t border-stone-100 mt-auto">
+                    <!-- Detalle del pago unificado o sesión a sesión -->
+                    <div class="bg-amber-50 p-3 rounded-xl border border-amber-200/50 mb-4 text-[11px] text-stone-600">
+                        <span class="block font-bold text-amber-800">Ahorro por Pago Completo:</span>
+                        <p id="combo1-savings-text">Paga 1.200.000 Gs en lugar de 1.500.000 Gs (Sesiones individuales a 250.000 Gs).</p>
+                    </div>
+
+                    <span class="text-[10px] text-stone-400 block uppercase tracking-wider font-semibold">Inversión Pago Único</span>
+                    <div class="flex items-baseline gap-2 mt-1 mb-5">
+                        <span class="text-3xl font-bold font-serif text-brand-slate" id="price-combo1" data-pyg="1200000" data-usd="240" data-eur="225">₲1,200,000</span>
+                        <span class="text-xs text-stone-500 font-bold active-currency">PYG</span>
+                    </div>
+                    
+                    <button onclick="simulatePurchase('Combo #1: Mentalidad y Finanzas', 'Acompañamiento Completo de 6 Sesiones (Pago Único)')" class="w-full border border-brand-charcoal hover:bg-brand-charcoal hover:text-white text-brand-charcoal py-3.5 rounded-xl font-bold text-xs uppercase tracking-wider smooth-transition">
+                        Seleccionar este Combo
+                    </button>
+                </div>
+            </div>
+
+            <!-- TARJETA 3: AUTOESTIMA E IMAGEN -->
+            <div class="bg-white rounded-3xl border-2 border-brand-accent overflow-hidden shadow-md hover:shadow-xl smooth-transition flex flex-col h-full relative">
+                <div class="absolute top-0 right-0 left-0 bg-brand-accent text-white text-center py-1 text-[10px] font-bold tracking-widest uppercase">
+                    Alianza Co-Creada Premium
+                </div>
+                
+                <div class="p-8 flex-grow pt-10">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="text-brand-accent text-[10px] font-bold uppercase tracking-widest">Combo Integral #3</span>
+                            <h3 class="text-xl font-bold text-brand-slate font-serif mt-1">Autoestima &amp; Imagen</h3>
+                        </div>
+                        <span class="bg-brand-accent/10 text-brand-accent text-xs font-bold px-3 py-1 rounded-full" id="modality-badge">Presencial</span>
+                    </div>
+                    
+                    <p class="text-stone-500 text-xs mt-3 mb-4">
+                        Construye tu autovaloración desde el interior mientras proyectas tu essence exterior junto al estilista experto **Cesar Baez**.
+                    </p>
+
+                    <!-- Selector de Formato (Presencial vs Virtual) -->
+                    <div class="bg-brand-sand p-1 rounded-xl flex gap-1 border border-stone-200 mb-6 text-xs font-bold">
+                        <button id="btn-presencial" onclick="toggleCombo3Modality('presencial')" class="flex-1 py-2 rounded-lg smooth-transition bg-brand-charcoal text-white shadow-sm">
+                            Presencial (PY)
+                        </button>
+                        <button id="btn-virtual" onclick="toggleCombo3Modality('virtual')" class="flex-1 py-2 rounded-lg smooth-transition text-stone-600 hover:bg-stone-200">
+                            Virtual (Global)
+                        </button>
+                    </div>
+
+                    <!-- Lista de características Combo 3 -->
+                    <div id="combo3-features" class="space-y-4 border-t border-b border-stone-100 py-6 text-xs sm:text-sm">
+                        <!-- Presencial por defecto -->
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-circle-check text-brand-goldDark mt-1 mr-3 flex-shrink-0"></i>
+                            <div>
+                                <strong class="text-brand-slate">3 Sesiones Psicológicas de Autoconcepto</strong>
+                                <p class="text-[11px] text-stone-500 mt-0.5">Saneamiento y reconstrucción del autovalor y diálogo interno positivo.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-scissors text-brand-accent mt-1 mr-3 flex-shrink-0"></i>
+                            <div>
+                                <strong class="text-brand-slate">Cambio de Look Físico (Presencial)</strong>
+                                <p class="text-[11px] text-stone-500 mt-0.5">Incluye: corte de cabello, peinado y maquillaje profesional ejecutados por Cesar Baez.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-shirt text-brand-accent mt-1 mr-3 flex-shrink-0"></i>
+                            <div>
+                                <strong class="text-brand-slate">Asesoramiento de Estilo e Imagen</strong>
+                                <p class="text-[11px] text-stone-500 mt-0.5">Co-diseño presencial de tu silueta, vestuario cápsula y colorimetría.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-8 bg-brand-cream/40 border-t border-stone-100 mt-auto">
+                    <span class="text-[10px] text-stone-400 block uppercase tracking-wider font-semibold">Valor del acompañamiento</span>
+                    <div class="flex items-baseline gap-2 mt-1 mb-5">
+                        <span class="text-2xl font-bold font-serif text-brand-slate text-gradient" id="price-combo3-txt">Presupuesto a Medida</span>
+                    </div>
+                    
+                    <button id="btn-combo3-submit" onclick="simulatePurchase('Alianza Premium Combo #3 Autoestima (Presencial)', 'Solicitud de presupuesto personalizado al equipo profesional para cambio presencial')" class="w-full bg-brand-accent hover:bg-brand-charcoal text-white py-3.5 rounded-xl font-bold text-xs uppercase tracking-wider smooth-transition shadow-md">
+                        Solicitar presupuesto al equipo profesional
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- MÉTODOS DE PAGO SEGUROS (SÓLO ACCESO PRIVADO POR WHATSAPP) -->
+    <section id="metodos-pago" class="bg-white py-16 border-t border-b border-stone-200">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="bg-brand-sand rounded-3xl border border-stone-200 p-8 md:p-12 text-center space-y-6 relative overflow-hidden shadow-lg">
+                <!-- Sutil fondo de escudo de seguridad -->
+                <div class="absolute -right-10 -bottom-10 w-40 h-40 opacity-[0.03] text-brand-gold pointer-events-none select-none">
+                    <i class="fa-solid fa-shield-halved text-9xl"></i>
+                </div>
+                
+                <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-emerald-50 text-emerald-600 mb-2">
+                    <i class="fa-solid fa-user-shield text-3xl"></i>
+                </div>
+                
+                <div class="space-y-2">
+                    <span class="text-xs font-bold tracking-widest uppercase text-brand-goldDark">Transparencia &amp; Protección de Datos</span>
+                    <h3 class="text-2xl md:text-3xl font-serif font-bold text-brand-slate">Información para tu Pago Seguro</h3>
+                    <p class="text-stone-500 text-xs sm:text-sm max-w-2xl mx-auto leading-relaxed">
+                        Con el fin de evitar riesgos de fraude cibernético, spam, ingeniería social o duplicación de identidad de terceros, **no publicamos datos bancarios, números de cuentas o identificaciones oficiales** de manera expuesta en internet.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-lg mx-auto text-left pt-2">
+                    <div class="bg-white p-4 rounded-2xl border border-stone-100 flex items-start gap-3">
+                        <span class="text-2xl">🇵🇾</span>
+                        <div>
+                            <strong class="text-xs text-brand-slate block">Residentes de Paraguay</strong>
+                            <p class="text-[11px] text-stone-500 mt-0.5 leading-relaxed">La vía oficial habilitada de forma privada es **Transferencia Bancaria Directa (SIPAP)**.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white p-4 rounded-2xl border border-stone-100 flex items-start gap-3">
+                        <span class="text-2xl">🌎</span>
+                        <div>
+                            <strong class="text-xs text-brand-slate block">Exterior de Paraguay</strong>
+                            <p class="text-[11px] text-stone-500 mt-0.5 leading-relaxed">El canal de recepción seguro para tu giro internacional es **Western Union**.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="text-[11px] text-stone-400 font-medium">
+                    * Una vez coordinado tu agendamiento, se te facilitarán las cuentas de forma segura y directa mediante nuestros canales privados.
+                </p>
+
+                <div class="pt-4 max-w-md mx-auto">
+                    <button onclick="requestSecurePaymentInfo()" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-4 rounded-2xl text-xs uppercase tracking-wider smooth-transition shadow-md flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-base"></i> Solicitar Datos de Pago Seguro por WhatsApp
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- POLÍTICAS DE CONSULTA -->
+    <section class="bg-brand-cream/60 py-12 border-b border-stone-200">
+        <div class="max-w-4xl mx-auto px-6">
+            <h3 class="text-lg font-serif font-bold text-brand-slate text-center mb-6 flex items-center justify-center gap-2">
+                <i class="fa-regular fa-calendar-check text-brand-goldDark"></i> Términos &amp; Políticas de Consulta Clínica
+            </h3>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center md:text-left text-xs text-stone-600 leading-relaxed">
+                <div class="bg-white p-5 rounded-2xl border border-stone-200/50 space-y-2">
+                    <strong class="text-brand-slate block text-sm"><i class="fa-solid fa-clock text-brand-goldDark mr-1"></i> Agendamiento</strong>
+                    <p>Para poder realizar el agendamiento y asegurar tu espacio, deberás abonar el 50% del monto o la totalidad del proceso con al menos **48 horas de anticipación**.</p>
+                </div>
+                <div class="bg-white p-5 rounded-2xl border border-stone-200/50 space-y-2">
+                    <strong class="text-brand-slate block text-sm"><i class="fa-solid fa-calendar-xmark text-brand-goldDark mr-1"></i> Modificación</strong>
+                    <p>Entiendo perfectamente que te pueden surgir imprevistos profesionales o personales. Siempre que me notifiques tu ausencia con un **mínimo de 24 horas de antelación**, con gusto reubicaré tu sesión sin ningún tipo de recargo o penalización.</p>
+                </div>
+                <div class="bg-white p-5 rounded-2xl border border-stone-200/50 space-y-2">
+                    <strong class="text-brand-slate block text-sm"><i class="fa-solid fa-hand-holding-dollar text-brand-goldDark mr-1"></i> Reembolsos</strong>
+                    <p>Los reembolsos por cancelaciones de turnos agendados aplican únicamente al notificarme con más de **24 horas de anticipación**.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROPUESTA CORPORATIVA -->
+    <section class="bg-white py-16 border-b border-stone-200">
+        <div class="max-w-4xl mx-auto px-6 text-center space-y-6">
+            <span class="inline-block bg-brand-accent/10 text-brand-accent px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest">
+                Para Organizaciones e Instituciones
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-serif font-bold text-brand-slate">Talleres, Charlas &amp; Conferencias</h2>
+            <p class="text-stone-600 text-sm max-w-2xl mx-auto leading-relaxed">
+                Diseño programas, conferencias, talleres o charlas a medida basados en la psicología del cambio y la resolución de problemas para empresas, directivos, mandos medios, instituciones educativas y comunidades interesadas en liderazgo y finanzas saludables.
+            </p>
+            <div class="pt-2">
+                <button onclick="simulateB2B()" class="bg-brand-charcoal hover:bg-brand-goldDark text-white px-8 py-3.5 rounded-xl font-bold text-xs uppercase tracking-widest smooth-transition shadow">
+                    <i class="fa-solid fa-file-invoice-dollar mr-2 text-brand-gold"></i> Solicitar propuesta corporativa
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section class="py-16 bg-brand-sand border-b border-stone-200">
+        <div class="max-w-3xl mx-auto px-6">
+            <div class="text-center mb-10">
+                <span class="text-xs font-bold tracking-widest uppercase text-stone-400">Transformación Sostenida</span>
+                <h3 class="text-2xl font-serif font-bold text-brand-slate mt-1">Testimonios de Pacientes</h3>
+            </div>
+            
+            <div class="bg-white p-8 rounded-3xl border border-stone-200 shadow-sm relative space-y-6">
+                <i class="fa-solid fa-quote-left text-brand-gold/20 text-5xl absolute top-6 left-6"></i>
+                
+                <p class="text-stone-600 text-xs sm:text-sm leading-relaxed italic relative z-10 pl-6 pt-2">
+                    "Tuvimos la oportunidad de contactar a Mariela en un momento especialmente complejo a nivel familiar, caracterizado por un profundo desorden y un quiebre sistémico significativo. Su abordaje, preciso, detallado y altamente enfocado, nos permitió iniciar un proceso de reconstrucción sólida, con resultados que se han sostenido en el tiempo. Destacamos no solo su capacidad profesional, sino también la claridad y compromiso con los que acompaña cada proceso. Sin duda, una excelente profesional."
+                </p>
+                
+                <div class="border-t border-stone-100 pt-4 flex justify-between items-center text-xs pl-6">
+                    <div>
+                        <strong class="text-brand-slate block font-bold">C. Martínez</strong>
+                        <span class="text-stone-400">Consultora Independiente</span>
+                    </div>
+                    <span class="text-stone-400 font-semibold"><i class="fa-solid fa-location-dot text-brand-accent/70 mr-1"></i> Asunción, Paraguay</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PREGUNTAS FRECUENTES -->
+    <section id="faq-section" class="py-16 bg-white max-w-3xl mx-auto px-6 border-b border-stone-200">
+        <div class="text-center mb-12">
+            <span class="text-xs font-bold tracking-widest uppercase text-stone-400">Dudas Resueltas</span>
+            <h2 class="text-2xl font-serif font-bold text-brand-slate mt-1">Preguntas Frecuentes</h2>
+            <p class="text-stone-500 text-xs mt-1 font-medium">Respuestas claras e inmediatas antes de agendar tu turno.</p>
+        </div>
+
+        <div class="space-y-4">
+            <!-- FAQ 1 -->
+            <div class="bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-sm">
+                <button onclick="toggleAccordion(1)" class="w-full px-6 py-5 text-left flex justify-between items-center hover:bg-stone-50 smooth-transition focus:outline-none">
+                    <span class="font-bold text-brand-slate text-sm">¿Cómo se coordinan las zonas horarias desde el extranjero?</span>
+                    <i id="acc-icon-1" class="fa-solid fa-chevron-down text-stone-400 smooth-transition"></i>
+                </button>
+                <div id="acc-content-1" class="hidden px-6 pb-5 text-xs sm:text-sm text-stone-600 leading-relaxed border-t border-stone-100 pt-3 bg-brand-sand/50">
+                    Trabajamos de forma cómoda y remota. Al momento de coordinar tu primera sesión, utilizaremos Google Calendar para sincronizar y adaptar de forma automática los horarios disponibles a tu huso local (Miami, Madrid, Bogotá, etc.).
+                </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-sm">
+                <button onclick="toggleAccordion(2)" class="w-full px-6 py-5 text-left flex justify-between items-center hover:bg-stone-50 smooth-transition focus:outline-none">
+                    <span class="font-bold text-brand-slate text-sm">¿Cómo se realizan los pagos nacionales e internacionales?</span>
+                    <i id="acc-icon-2" class="fa-solid fa-chevron-down text-stone-400 smooth-transition"></i>
+                </button>
+                <div id="acc-content-2" class="hidden px-6 pb-5 text-xs sm:text-sm text-stone-600 leading-relaxed border-t border-stone-100 pt-3 bg-brand-sand/50">
+                    Para residentes en Paraguay, la gestión es vía transferencia bancaria SIPAP (Banca Privada). Para pacientes del extranjero, el canal seguro de envío es Western Union. Por motivos de seguridad y confidencialidad, las instrucciones y datos oficiales de transferencia te serán proporcionados de forma privada tras solicitar tu reserva.
+                </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-sm">
+                <button onclick="toggleAccordion(3)" class="w-full px-6 py-5 text-left flex justify-between items-center hover:bg-stone-50 smooth-transition focus:outline-none">
+                    <span class="font-bold text-brand-slate text-sm">¿Tengo que indagar en mi pasado para ver cambios?</span>
+                    <i id="acc-icon-3" class="fa-solid fa-chevron-down text-stone-400 smooth-transition"></i>
+                </button>
+                <div id="acc-content-3" class="hidden px-6 pb-5 text-xs sm:text-sm text-stone-600 leading-relaxed border-t border-stone-100 pt-3 bg-brand-sand/50">
+                    No. El modelo de **Terapia Breve Estratégica** está centrado en el presente. Analizamos cómo funciona tu dificultad hoy en día y aplicamos cambios estratégicos, evitando análisis eternos sobre el pasado que retrasen el bienestar. No te prometo un proceso libre de incomodidad, sino mi guía, asesoramiento constante y el diseño de estrategias personalizadas para resolverlo de raíz.
+                </div>
+            </div>
+
+            <!-- FAQ 4 -->
+            <div class="bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-sm">
+                <button onclick="toggleAccordion(4)" class="w-full px-6 py-5 text-left flex justify-between items-center hover:bg-stone-50 smooth-transition focus:outline-none">
+                    <span class="font-bold text-brand-slate text-sm">¿Por qué un psicólogo clínico se involucra en mentoría financiera?</span>
+                    <i id="acc-icon-4" class="fa-solid fa-chevron-down text-stone-400 smooth-transition"></i>
+                </button>
+                <div id="acc-content-4" class="hidden px-6 pb-5 text-xs sm:text-sm text-stone-600 leading-relaxed border-t border-stone-100 pt-3 bg-brand-sand/50">
+                    Porque tus conductas frente al dinero están guiadas por emociones, improntas familiares e inconscientes. Los bloqueos de cobro, desorganización, deudas o ansiedad económica no son problemas matemáticos, son patrones mentales y emocionales.
+                </div>
+            </div>
+
+            <!-- FAQ 5 -->
+            <div class="bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-sm">
+                <button onclick="toggleAccordion(5)" class="w-full px-6 py-5 text-left flex justify-between items-center hover:bg-stone-50 smooth-transition focus:outline-none">
+                    <span class="font-bold text-brand-slate text-sm">¿Qué ocurre si necesito reprogramar una cita ya establecida?</span>
+                    <i id="acc-icon-5" class="fa-solid fa-chevron-down text-stone-400 smooth-transition"></i>
+                </button>
+                <div id="acc-content-5" class="hidden px-6 pb-5 text-xs sm:text-sm text-stone-600 leading-relaxed border-t border-stone-100 pt-3 bg-brand-sand/50">
+                    Entiendo perfectamente que te pueden surgir imprevistos profesionales o personales. Siempre que me notifiques tu ausencia con un **mínimo de 24 horas de antelación**, con gusto reubicaré tu sesión sin ningún tipo de recargo o penalización.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROYECTO DIGITAL (YOUTUBE) -->
+    <section class="bg-brand-charcoal text-brand-cream py-16">
+        <div class="max-w-4xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-4">
+                <span class="text-xs uppercase tracking-widest text-brand-gold font-bold">La Bitácora de Mi Viaje</span>
+                <h3 class="text-2xl font-serif font-bold">¡Hola! Soy Marie 🦋</h3>
+                <div class="text-stone-300 text-xs leading-relaxed space-y-3">
+                    <p>
+                        Y este canal es la bitácora de mi viaje. Soy psicóloga clínica, me encanta la poesía y estoy comenzando mi camino como mentora financiera. Siempre me ha fascinado entender cómo lo que pasa en nuestra mente y en nuestras emociones se termina reflejando en la forma en que manejamos nuestra vida y nuestro bolsillo.
+                    </p>
+                    <p>
+                        Actualmente estoy escribiendo mi primer libro: una novela narrativa que entrelaza historias y poesía sobre los laberintos emocionales del ser humano. 
+                    </p>
+                    <p>
+                        Aquí no vas a encontrar fórmulas mágicas ni soluciones empaquetadas que le sirvan a todo el mundo. Desde mi perspectiva clínica, prefiero que exploremos cómo funcionan los problemas reales, por qué a veces lo que intentamos para solucionarlos solo los empeora, y cómo las emociones tiñen nuestras decisiones.
+                    </p>
+                    <p class="text-brand-gold font-semibold">
+                        Si eres una persona curiosa, te gusta leer, viajar y quieres cuestionar tu forma de ver el mundo, ¡únete! 💓
+                    </p>
+                </div>
+                <div class="pt-4">
+                    <a href="https://www.youtube.com/@PsicoMarie" target="_blank" class="inline-flex items-center gap-2 text-xs bg-red-600 hover:bg-red-700 text-white px-5 py-3 rounded-xl font-bold smooth-transition shadow-md">
+                        <i class="fa-brands fa-youtube text-sm"></i> Suscribirse en @PsicoMarie
+                    </a>
+                </div>
+            </div>
+            <div class="bg-white/5 p-8 rounded-3xl border border-white/10 flex flex-col justify-center text-center space-y-4">
+                <i class="fa-solid fa-compass text-4xl text-brand-gold/80 animate-spin" style="animation-duration: 25s"></i>
+                <p class="text-xs text-stone-300 italic">
+                    "Viajar expande los horizontes del mundo; la psicología estratégica alinea tu mundo interno para que disfrutes de tu travesía."
+                </p>
+                <span class="text-xs font-bold text-brand-gold">— PsicoMarie</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- GLOSARIO METODOLÓGICO -->
+    <section class="py-16 bg-white border-t border-stone-200">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <span class="text-xs font-bold tracking-widest uppercase text-stone-400">Bases Científicas</span>
+                <h2 class="text-2xl sm:text-3xl font-serif font-bold text-brand-slate mt-1">Glosario Metodológico</h2>
+                <p class="text-stone-500 text-xs mt-1">Conoce de forma técnica los pilares prácticos de nuestro acompañamiento.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-xs sm:text-sm">
+                <div class="space-y-2 border-b border-stone-100 pb-6">
+                    <strong class="text-brand-slate block font-serif text-base"><i class="fa-solid fa-bolt text-brand-goldDark mr-2"></i> Terapia Breve Estratégica</strong>
+                    <p class="text-stone-600 leading-relaxed">
+                        Es una intervención psicológica clínica enfocada en resolver problemas complejos en tiempo breve. Analiza el funcionamiento presente de tu dificultad, identifica el bucle de "soluciones ensayadas" infructuosas e introduce pautas y cambios estratégicos para resolver el conflicto de raíz.
+                    </p>
+                </div>
+                
+                <div class="space-y-2 border-b border-stone-100 pb-6">
+                    <strong class="text-brand-slate block font-serif text-base"><i class="fa-solid fa-brain text-brand-goldDark mr-2"></i> Hipnoterapia Clínica</strong>
+                    <p class="text-stone-600 leading-relaxed">
+                        Un acelerador terapéutico. Mediante un estado de relajación consciente guiada, se logran adquirir sugestiones y adaptaciones positivas en la mente inconsciente de una manera orgánica y respetuosa, esquivando las barreras del pensamiento hiperanalítico.
+                    </p>
+                </div>
+
+                <div class="space-y-2 border-b border-stone-100 pb-6 md:border-b-0 md:pb-0">
+                    <strong class="text-brand-slate block font-serif text-base"><i class="fa-solid fa-wallet text-brand-goldDark mr-2"></i> Mentoría Financiera Emocional</strong>
+                    <p class="text-stone-600 leading-relaxed">
+                        Aborda el estrés económico, las deudas y la desorganización de cobros o tarifas. Une la ingeniería financiera elemental con la decodificación de las improntas y emociones arraigadas con respecto al dinero.
+                    </p>
+                </div>
+
+                <div class="space-y-2 md:border-b-0 md:pb-0">
+                    <strong class="text-brand-slate block font-serif text-base"><i class="fa-solid fa-wand-magic-sparkles text-brand-goldDark mr-2"></i> Psicoestética</strong>
+                    <p class="text-stone-600 leading-relaxed">
+                        El nexo directo entre la asimilación psicológica de nuestra autoestima interna y la expresión de nuestra imagen personal externa, construyendo una coherencia de proyección identitaria frente al entorno.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-brand-slate text-stone-400 py-12 text-center text-xs border-t border-stone-850">
+        <div class="max-w-4xl mx-auto px-6 space-y-6">
+            <p class="font-bold text-white font-serif tracking-widest text-sm">Psic. Mariela Florentín</p>
+            <p>Atención Psicológica Online &amp; Psicoestética Integral | Lambaré, Paraguay &amp; El Mundo</p>
+            
+            <!-- Redes Sociales en Footer -->
+            <div class="flex items-center justify-center gap-4 pt-2">
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/psico.mariefm?utm_source=qr&igsh=MXFmcWZoYjRzaXkzMA==" target="_blank" class="w-9 h-9 rounded-full bg-stone-850 hover:bg-brand-gold hover:text-brand-charcoal flex items-center justify-center text-stone-350 transition-all duration-300 shadow-sm" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram text-sm"></i>
+                </a>
+                <!-- TikTok -->
+                <a href="https://www.tiktok.com/@psico.marie?_r=1&_t=ZS-96sRi721UFs" target="_blank" class="w-9 h-9 rounded-full bg-stone-850 hover:bg-brand-gold hover:text-brand-charcoal flex items-center justify-center text-stone-350 transition-all duration-300 shadow-sm" aria-label="TikTok">
+                    <i class="fa-brands fa-tiktok text-sm"></i>
+                </a>
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/share/18isy36cmR/" target="_blank" class="w-9 h-9 rounded-full bg-stone-850 hover:bg-brand-gold hover:text-brand-charcoal flex items-center justify-center text-stone-350 transition-all duration-300 shadow-sm" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f text-sm"></i>
+                </a>
+                <!-- LinkedIn -->
+                <a href="https://www.linkedin.com/in/psico-mariela-florentin-3b4ba2318?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="w-9 h-9 rounded-full bg-stone-850 hover:bg-brand-gold hover:text-brand-charcoal flex items-center justify-center text-stone-350 transition-all duration-300 shadow-sm" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in text-sm"></i>
+                </a>
+            </div>
+
+            <p class="text-stone-500 pt-2">© 2026 Todos los derechos reservados. Diseñado bajo principios de Privacidad y Conversión de Alto Valor.</p>
+        </div>
+    </footer>
+
+    <!-- MODAL DE SIMULACIÓN DE WHATSAPP / DATOS DE PAGO SEGUROS -->
+    <div id="simulated-drawer" class="fixed inset-0 bg-brand-charcoal/70 backdrop-blur-sm flex items-center justify-center p-4 z-50 hidden">
+        <div class="bg-white rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl border border-stone-100 flex flex-col">
+            <!-- Header WhatsApp -->
+            <div class="bg-emerald-600 text-white p-6 flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-xl font-bold">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-sm leading-tight">Canal de Agendamiento Directo</h4>
+                        <p class="text-[10px] text-emerald-100 font-medium">Reserva segura y confidencial protegida</p>
+                    </div>
+                </div>
+                <button onclick="closeModal()" class="text-white hover:text-stone-200 text-lg">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            
+            <!-- Contenido del Modal -->
+            <div class="p-6 space-y-4 max-h-[70vh] overflow-y-auto">
+                <p class="text-xs text-stone-500 leading-relaxed">
+                    Al hacer clic en <strong class="text-emerald-700">"Abrir Chat Real"</strong> se te redirigirá de forma cifrada a WhatsApp con el siguiente mensaje listo para enviar con un toque:
+                </p>
+                
+                <div class="bg-brand-sand p-4 rounded-xl border border-stone-200 font-mono text-xs text-stone-700 leading-relaxed select-all relative">
+                    <span class="text-emerald-700 font-bold">Mensaje listo para enviar:</span> <br>
+                    <span id="whatsapp-simulated-message" class="block mt-2 whitespace-pre-wrap"></span>
+                </div>
+
+                <!-- Aviso de Seguridad Interno -->
+                <div id="modal-payment-container" class="bg-blue-50/70 p-4 rounded-xl border border-blue-200 text-[11px] text-stone-600 space-y-2">
+                    <span class="block font-bold text-blue-800"><i class="fa-solid fa-shield-halved mr-1"></i> Protocolo de Seguridad Activo:</span>
+                    <p class="leading-relaxed">
+                        Por tu seguridad e integridad financiera, no compartimos números de cuentas bancarias ni direcciones físicas por este canal abierto. Una vez iniciado nuestro chat, te facilitaremos los datos exactos correspondientes de manera privada.
+                    </p>
+                </div>
+
+                <div class="bg-brand-gold/10 p-3 rounded-lg text-[11px] text-brand-goldDark flex items-start gap-2">
+                    <i class="fa-solid fa-lightbulb mt-0.5 flex-shrink-0"></i>
+                    <span>Este formato optimiza y resguarda tu experiencia mitigando cualquier tipo de fraude informático.</span>
+                </div>
+            </div>
+
+            <!-- Botones de Acción -->
+            <div class="p-6 bg-stone-50 border-t border-stone-100 flex gap-3">
+                <button onclick="closeModal()" class="flex-1 border border-stone-300 hover:bg-stone-100 text-stone-700 font-bold py-2.5 rounded-xl text-xs transition-all">
+                    Volver a la Web
+                </button>
+                <button onclick="triggerRealRedirect()" class="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 rounded-xl text-xs transition-all shadow-md flex items-center justify-center gap-1.5">
+                    Abrir Chat Real <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCRIPT DE COMPORTAMIENTOS DINÁMICOS -->
+    <script>
+        let currentCurrency = 'PYG';
+        let combo3Modality = 'presencial';
+        let lastSelectedService = '';
+        let lastServiceDetail = '';
+
+        // Cambio de Divisas (USD, EUR, PYG)
+        function setCurrency(currency) {
+            currentCurrency = currency;
+            
+            // Gestión visual de botones
+            const btnPyg = document.getElementById('currency-pyg');
+            const btnUsd = document.getElementById('currency-usd');
+            const btnEur = document.getElementById('currency-eur');
+
+            [btnPyg, btnUsd, btnEur].forEach(btn => {
+                btn.className = "px-5 py-2 rounded-xl text-xs font-bold smooth-transition text-stone-600 hover:bg-stone-200";
+            });
+
+            const activeBtn = document.getElementById(`currency-${currency.toLowerCase()}`);
+            activeBtn.className = "px-5 py-2 rounded-xl text-xs font-bold smooth-transition bg-brand-charcoal text-white shadow-sm";
+
+            // Modificar etiquetas activas de moneda
+            document.querySelectorAll('.active-currency').forEach(el => {
+                el.innerText = currency;
+            });
+
+            // Actualizar precios y notas del catálogo
+            updatePrices();
+        }
+
+        function updatePrices() {
+            // Precio Sesión Individual
+            const ind = document.getElementById('price-individual');
+            const indVal = ind.getAttribute(`data-${currentCurrency.toLowerCase()}`);
+            ind.innerText = formatPrice(indVal, currentCurrency);
+
+            // Ajustar nota de comisiones en sesión individual
+            const comNotice = document.getElementById('individual-com-notice');
+            const descInd = document.getElementById('desc-individual-price');
+            if (currentCurrency === 'PYG') {
+                comNotice.innerText = "Para Residentes de Paraguay.";
+                descInd.innerText = "Consultas subsecuentes a un costo de 250.000 Gs.";
+            } else if (currentCurrency === 'USD') {
+                comNotice.innerText = "Para el extranjero: 45 USD + comisiones de Western Union.";
+                descInd.innerText = "Consultas subsecuentes a un costo de 45 USD.";
+            } else {
+                comNotice.innerText = "Para el extranjero: 42 EUR + comisiones de Western Union.";
+                descInd.innerText = "Consultas subsecuentes a un costo de 42 EUR.";
+            }
+
+            // Precio Combo 1
+            const c1 = document.getElementById('price-combo1');
+            const c1Val = c1.getAttribute(`data-${currentCurrency.toLowerCase()}`);
+            c1.innerText = formatPrice(c1Val, currentCurrency);
+
+            // Texto de Ahorro Combo 1
+            const savingsText = document.getElementById('combo1-savings-text');
+            if (currentCurrency === 'PYG') {
+                savingsText.innerHTML = "Ahorra al pagar completo: <strong>1.200.000 Gs</strong> en lugar de 1.500.000 Gs (o 6 de 250.000 Gs sin descuento).";
+            } else if (currentCurrency === 'USD') {
+                savingsText.innerHTML = "Ahorra al pagar completo: <strong>240 USD</strong> (+comisión) en lugar de 270 USD (o 6 de 45 USD sin descuento).";
+            } else {
+                savingsText.innerHTML = "Ahorra al pagar completo: <strong>225 EUR</strong> (+comisión) en lugar de 252 EUR (o 6 de 42 EUR sin descuento).";
+            }
+        }
+
+        function formatPrice(val, currency) {
+            if (currency === 'PYG') {
+                return '₲' + parseInt(val).toLocaleString('es-PY');
+            } else if (currency === 'EUR') {
+                return '€' + val;
+            } else {
+                return '$' + val;
+            }
+        }
+
+        // Conmutador del Combo 3 (Presencial vs Virtual)
+        function toggleCombo3Modality(modality) {
+            combo3Modality = modality;
+            const btnPres = document.getElementById('btn-presencial');
+            const btnVirt = document.getElementById('btn-virtual');
+            const featuresBox = document.getElementById('combo3-features');
+            const badge = document.getElementById('modality-badge');
+
+            if (modality === 'presencial') {
+                btnPres.className = "flex-1 py-2 rounded-lg smooth-transition bg-brand-charcoal text-white shadow-sm";
+                btnVirt.className = "flex-1 py-2 rounded-lg smooth-transition text-stone-600 hover:bg-stone-200";
+                badge.innerText = "Presencial";
+                badge.className = "bg-brand-accent/10 text-brand-accent text-xs font-bold px-3 py-1 rounded-full";
+
+                featuresBox.innerHTML = `
+                    <div class="flex items-start">
+                        <i class="fa-solid fa-circle-check text-brand-goldDark mt-1 mr-3 flex-shrink-0"></i>
+                        <div>
+                            <strong class="text-brand-slate">3 Sesiones Psicológicas de Autoconcepto</strong>
+                            <p class="text-[11px] text-stone-500 mt-0.5">Saneamiento y reconstrucción del autovalor y diálogo interno positivo.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fa-solid fa-scissors text-brand-accent mt-1 mr-3 flex-shrink-0"></i>
+                        <div>
+                            <strong class="text-brand-slate">Cambio de Look Físico (Presencial)</strong>
+                            <p class="text-[11px] text-stone-500 mt-0.5">Incluye: corte de cabello, peinado y maquillaje profesional ejecutados por Cesar Baez.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fa-solid fa-shirt text-brand-accent mt-1 mr-3 flex-shrink-0"></i>
+                        <div>
+                            <strong class="text-brand-slate">Asesoramiento de Estilo e Imagen</strong>
+                            <p class="text-[11px] text-stone-500 mt-0.5">Co-diseño presencial de tu silueta, vestuario cápsula y colorimetría.</p>
+                        </div>
+                    </div>
+                `;
+            } else {
+                btnVirt.className = "flex-1 py-2 rounded-lg smooth-transition bg-brand-charcoal text-white shadow-sm";
+                btnPres.className = "flex-1 py-2 rounded-lg smooth-transition text-stone-600 hover:bg-stone-200";
+                badge.innerText = "Virtual";
+                badge.className = "bg-brand-charcoal/10 text-brand-charcoal text-xs font-bold px-3 py-1 rounded-full";
+
+                featuresBox.innerHTML = `
+                    <div class="flex items-start">
+                        <i class="fa-solid fa-circle-check text-brand-goldDark mt-1 mr-3 flex-shrink-0"></i>
+                        <div>
+                            <strong class="text-brand-slate">3 Sesiones Psicológicas de Autoconcepto</strong>
+                            <p class="text-[11px] text-stone-500 mt-0.5">Saneamiento del diálogo interno de autovaloración de forma remota.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i class="fa-solid fa-video text-brand-accent mt-1 mr-3 flex-shrink-0"></i>
+                        <div>
+                            <strong class="text-brand-slate">2 Sesiones de Asesoramiento de Imagen Virtual</strong>
+                            <p class="text-[11px] text-stone-500 mt-0.5">Análisis cromático digital, estructura de guardarropa inteligente a distancia.</p>
+                        </div>
+                    </div>
+                `;
+            }
+        }
+
+        // Acordeones FAQ
+        function toggleAccordion(id) {
+            const content = document.getElementById(`acc-content-${id}`);
+            const icon = document.getElementById(`acc-icon-${id}`);
+
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.className = "fa-solid fa-chevron-up text-brand-goldDark smooth-transition";
+            } else {
+                content.classList.add('hidden');
+                icon.className = "fa-solid fa-chevron-down text-stone-400 smooth-transition";
+            }
+        }
+
+        // Simulación de canal de agendamiento sin exposición
+        function simulatePurchase(serviceName, detail) {
+            lastSelectedService = serviceName;
+            lastServiceDetail = detail;
+            const messageElement = document.getElementById('whatsapp-simulated-message');
+            const drawer = document.getElementById('simulated-drawer');
+            
+            // Generar Mensaje de Conversión Directa
+            const finalMessage = `¡Hola Mariela! He estado revisando tu carta de servicios interactiva y quiero agendar mi proceso. Me interesa el servicio de: "${serviceName}" (${detail}). Mi moneda preferida es ${currentCurrency}. ¿Me podrías indicar los pasos de agendamiento y disponibilidad horaria por favor?`;
+            
+            messageElement.innerText = finalMessage;
+            drawer.classList.remove('hidden');
+        }
+
+        // Solicitud directa de datos de pago seguros
+        function requestSecurePaymentInfo() {
+            const messageElement = document.getElementById('whatsapp-simulated-message');
+            const drawer = document.getElementById('simulated-drawer');
+            
+            const finalMessage = `¡Hola Mariela! Deseo iniciar mi proceso de acompañamiento contigo. ¿Me podrías facilitar de forma privada los datos correspondientes para realizar el pago seguro del servicio? Muchas gracias.`;
+            
+            messageElement.innerText = finalMessage;
+            drawer.classList.remove('hidden');
+        }
+
+        // Propuesta corporativa
+        function simulateB2B() {
+            lastSelectedService = 'Capacitación o Conferencia Corporativa';
+            const messageElement = document.getElementById('whatsapp-simulated-message');
+            const drawer = document.getElementById('simulated-drawer');
+            
+            const finalMessage = `Estimada Psic. Mariela, represento a una organización/institución y me gustaría solicitar una propuesta formal para talleres, conferencias o capacitaciones a medida.`;
+            
+            messageElement.innerText = finalMessage;
+            drawer.classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('simulated-drawer').classList.add('hidden');
+        }
+
+        // Redirección Real al WhatsApp Oficial de Mariela
+        function triggerRealRedirect() {
+            const phone = "595985518288"; // Número real verificado
+            const msg = document.getElementById('whatsapp-simulated-message').innerText;
+            const encoded = encodeURIComponent(msg);
+            
+            window.open(`https://wa.me/${phone}?text=${encoded}`, '_blank');
+            closeModal();
+        }
+
+        // Inicializar
+        window.onload = function() {
+            setCurrency('PYG'); // Residentes de Paraguay como inicial por defecto
+        }
+    </script>
+</body>
+</html>
